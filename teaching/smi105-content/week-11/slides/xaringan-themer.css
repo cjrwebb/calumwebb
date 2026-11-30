@@ -62,7 +62,6 @@
   --white: #FFFFFF;
   --black: #000000;
   --tuos_purple: #440099;
-  --white: #F8F8F8;
   --grey: #131E2960;
   --tuos_blue: #9ADBE8;
   --tuos_mint: #00CE7C;
@@ -309,12 +308,6 @@ table.dataTable.hover tbody tr:hover, table.dataTable.display tbody tr:hover {
 }
 .bg-tuos_purple {
   background-color: var(--tuos_purple);
-}
-.white {
-  color: var(--white);
-}
-.bg-white {
-  background-color: var(--white);
 }
 .grey {
   color: var(--grey);
