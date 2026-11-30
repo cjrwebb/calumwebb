@@ -2143,7 +2143,7 @@ mat_yd <- as.matrix(youtube_d)
 mat_yd[lower.tri(mat_yd)] <- NA
 
 as.tibble(mat_yd) %>% 
-  add_rownames() %>%
+  rownames_to_column() %>%
   pivot_longer(cols = -rowname, names_to = "obs", values_to = "diss") %>%
   ggplot() +
   geom_tile(aes(x = as.numeric(rowname), y = as.numeric(obs), fill = diss)) +
@@ -2551,9 +2551,9 @@ class: middle
 
 <center>
 
-```{r, echo = FALSE, out.width = "60%"}
+```{r, echo = FALSE, out.width = "60%", fig.alt="QR code for class activity"}
 
-knitr::include_graphics("images/SMI606-week-10-wooclap-2.png")
+knitr::include_graphics("images/smi606-week-10-wooclap-2.png")
 
 ```
 
